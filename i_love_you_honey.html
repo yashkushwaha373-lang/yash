@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>I love you honey</title>
+  <style>
+    :root{
+      --pink:#ffb7d1;
+      --mint:#b9f6d1;
+      --deep-pink:#ff84b3;
+      --deep-mint:#6fe7b2;
+      font-family:'Helvetica Neue',system-ui,Arial;
+    }
+    html,body{margin:0;padding:0;min-height:100%;overflow-x:hidden;background:linear-gradient(180deg,var(--pink) 0%,#fff 40%,var(--mint) 100%);color:#2b1b2b;scroll-behavior:smooth;}
+    .hearts{position:fixed;top:0;left:0;width:100%;height:100%;overflow:hidden;z-index:-1;}
+    .heart{position:absolute;color:rgba(255,255,255,0.3);animation:float 12s linear infinite;}
+    @keyframes float{0%{transform:translateY(100vh) scale(0.8);opacity:0.6;}100%{transform:translateY(-10vh) scale(1.2);opacity:0;}}
+    .container{max-width:900px;margin:auto;padding:40px;position:relative;}
+    section{margin:60px 0;}
+    .card{background:rgba(255,255,255,0.5);backdrop-filter:blur(8px);border-radius:20px;padding:60px;box-shadow:0 4px 20px rgba(0,0,0,0.1);position:relative;}
+    .para{font-size:26px;line-height:1.9;position:relative;z-index:2;}
+    .para p{margin-bottom:30px;}
+    .side-heart{position:absolute;font-size:48px;opacity:0.4;animation:floatSide 6s ease-in-out infinite alternate;}
+    .side-heart.left{left:-50px;top:20%;color:var(--deep-pink);}
+    .side-heart.right{right:-50px;bottom:20%;color:var(--deep-mint);}
+    @keyframes floatSide{0%{transform:translateY(0);}100%{transform:translateY(30px);}}
+  </style>
+</head>
+<body>
+  <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/4csSjpkgRI06CpVeYfIjwM?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  <div class="hearts" id="hearts"></div>
+
+  <div class="container">
+    <section class="card">
+      <div class="side-heart left">❤</div>
+      <div class="side-heart right">💚</div>
+      <div class="para">
+        <p>i request my queen to play the music before u start reading this
+        Hi Sanchita, I'm sorry for everything. Can I say something? I always wanted to be in Japan — in the rain, drinking hot tea. I always wanted to live in a huge duplex in the mountains. I always wanted to have a little girl. I’ve always been a dreamer — I was a dreamer before I met you.</p>
+
+        <p>These are just small things out of the many dreams I’ve had. But the truth is, when I dream of doing all this, I think of doing it with you. You are there in every thought in my brain, in every nerve of my heart. You’re there because I love you with all my life, with all my body, with all my soul.</p>
+
+        <p>All my life, my soul kept running, searching for its missing part. When I met you, I finally found it — and now it doesn’t want to let go. Ever. You going even slightly away from me kills me.</p>
+
+        <p>I’m sorry for how I’ve been acting these past few days. I love you more than life itself, baby. You’re the perfect girl — believe me, you’re the perfect girl of my life. You’re the one good thing in my world, and it’s perfect. You’re the prettiest girl, my baby, the one I want to protect from the world forever and ever.</p>
+
+        <p>I love you, Sanchita. I really do. I promise, a few hundred miles away, there’s a guy madly and insanely in love with you — waiting to feel your touch and recognize your scent, and never let go of it. Your gravity pulls me towards you, no matter where I am or how I am. You have all the power over me — I’m all yours, baby, just yours.</p>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
